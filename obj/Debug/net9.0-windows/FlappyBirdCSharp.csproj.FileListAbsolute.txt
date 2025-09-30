@@ -1,0 +1,15 @@
+C:\Users\nurul\OneDrive\Desktop\flappy birdf\bin\Debug\net9.0-windows\FlappyBirdCSharp.exe
+C:\Users\nurul\OneDrive\Desktop\flappy birdf\bin\Debug\net9.0-windows\FlappyBirdCSharp.deps.json
+C:\Users\nurul\OneDrive\Desktop\flappy birdf\bin\Debug\net9.0-windows\FlappyBirdCSharp.runtimeconfig.json
+C:\Users\nurul\OneDrive\Desktop\flappy birdf\bin\Debug\net9.0-windows\FlappyBirdCSharp.dll
+C:\Users\nurul\OneDrive\Desktop\flappy birdf\bin\Debug\net9.0-windows\FlappyBirdCSharp.pdb
+C:\Users\nurul\OneDrive\Desktop\flappy birdf\obj\Debug\net9.0-windows\FlappyBirdCSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nurul\OneDrive\Desktop\flappy birdf\obj\Debug\net9.0-windows\FlappyBirdCSharp.AssemblyInfoInputs.cache
+C:\Users\nurul\OneDrive\Desktop\flappy birdf\obj\Debug\net9.0-windows\FlappyBirdCSharp.AssemblyInfo.cs
+C:\Users\nurul\OneDrive\Desktop\flappy birdf\obj\Debug\net9.0-windows\FlappyBirdCSharp.csproj.CoreCompileInputs.cache
+C:\Users\nurul\OneDrive\Desktop\flappy birdf\obj\Debug\net9.0-windows\FlappyBirdCSharp.dll
+C:\Users\nurul\OneDrive\Desktop\flappy birdf\obj\Debug\net9.0-windows\refint\FlappyBirdCSharp.dll
+C:\Users\nurul\OneDrive\Desktop\flappy birdf\obj\Debug\net9.0-windows\FlappyBirdCSharp.pdb
+C:\Users\nurul\OneDrive\Desktop\flappy birdf\obj\Debug\net9.0-windows\FlappyBirdCSharp.genruntimeconfig.cache
+C:\Users\nurul\OneDrive\Desktop\flappy birdf\obj\Debug\net9.0-windows\ref\FlappyBirdCSharp.dll
+C:\Users\nurul\OneDrive\Desktop\flappy birdf\bin\Debug\net9.0-windows\Assets\bird.jpg
